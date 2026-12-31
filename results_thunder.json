@@ -1,0 +1,12 @@
+{
+ "year": 2025,
+ "cases": 9834,
+ "thunder_hours": 517,
+ "level": 0.0734,
+ "caught": 0.47,
+ "false_alarms": 0.802,
+ "alarm_on_share": 0.125,
+ "ranking": 0.202,
+ "ranking_motion_rule": 0.125,
+ "ranking_by_luck": 0.053
+}

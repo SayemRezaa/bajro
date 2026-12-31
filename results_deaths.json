@@ -1,0 +1,62 @@
+[
+ {
+  "place": "Atwari",
+  "time": "2026-04-26 08:00",
+  "killed": 1,
+  "track": ".t .t Ot .t .- .- .- .- .- .t .t .t .t"
+ },
+ {
+  "place": "Gabtali",
+  "time": "2026-04-26 12:00",
+  "killed": 1,
+  "track": ".- .- ? ? ? ? .- .t .t .- .t .t .t"
+ },
+ {
+  "place": "Pirganj",
+  "time": "2026-04-26 14:00",
+  "killed": 1,
+  "track": ".- .- .- .- .- A- At Ot Ot Ot Ot Ot Ot"
+ },
+ {
+  "place": "Tarash",
+  "time": "2026-04-26 15:30",
+  "killed": 1,
+  "track": ".- .- .t .t .- .- .- .t .t .t .t .t At"
+ },
+ {
+  "place": "Sundarganj",
+  "time": "2026-04-26 16:30",
+  "killed": 3,
+  "track": "At Ot Ot Ot Ot Ot Ot Ot Ot Ot Ot Ot Ot"
+ },
+ {
+  "place": "Raiganj",
+  "time": "2026-04-26 17:00",
+  "killed": 1,
+  "track": ".- .- .- .t .t .t .t At At At Ot Ot Ot"
+ },
+ {
+  "place": "Singra",
+  "time": "2026-04-26 17:00",
+  "killed": 1,
+  "track": ".- .- .t .t .t .t .t .t At Ot Ot Ot Ot"
+ },
+ {
+  "place": "Rajbari",
+  "time": "2026-04-29 06:30",
+  "killed": 1,
+  "track": ".t .t .t .t .- .- .- .- .- .- At Ot Ot"
+ },
+ {
+  "place": "Tarakanda",
+  "time": "2026-04-29 07:00",
+  "killed": 1,
+  "track": "O- O- O- O- Ot Ot Ot Ot Ot Ot Ot Ot Ot"
+ },
+ {
+  "place": "Taraganj",
+  "time": "2026-04-29 11:00",
+  "killed": 1,
+  "track": "Ot Ot Ot Ot Ot ? ? ? ? .- .- Ot Ot"
+ }
+]

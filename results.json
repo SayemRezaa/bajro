@@ -1,0 +1,149 @@
+{
+ "2024": {
+  "cloud": {
+   "distance": {
+    "caught": 0.564,
+    "false_alarms": 0.625,
+    "csi": 0.291,
+    "ranking": 0.366,
+    "events": 130781,
+    "cases": 9435182
+   },
+   "motion": {
+    "caught": 0.548,
+    "false_alarms": 0.4,
+    "csi": 0.401,
+    "ranking": 0.49,
+    "events": 130781,
+    "cases": 9435182
+   },
+   "stormnet": {
+    "caught": 0.633,
+    "false_alarms": 0.445,
+    "csi": 0.42,
+    "ranking": 0.626,
+    "events": 130781,
+    "cases": 9435182
+   }
+  },
+  "airport_thunder": {
+   "distance": {
+    "caught": 0.391,
+    "false_alarms": 0.773,
+    "csi": 0.168,
+    "ranking": 0.187,
+    "events": 115,
+    "cases": 5264
+   },
+   "motion": {
+    "caught": 0.513,
+    "false_alarms": 0.765,
+    "csi": 0.192,
+    "ranking": 0.191,
+    "events": 115,
+    "cases": 5264
+   },
+   "stormnet": {
+    "caught": 0.47,
+    "false_alarms": 0.76,
+    "csi": 0.189,
+    "ranking": 0.216,
+    "events": 115,
+    "cases": 5264
+   }
+  }
+ },
+ "2025": {
+  "cloud": {
+   "distance": {
+    "caught": 0.599,
+    "false_alarms": 0.611,
+    "csi": 0.308,
+    "ranking": 0.393,
+    "events": 208469,
+    "cases": 9217782
+   },
+   "motion": {
+    "caught": 0.622,
+    "false_alarms": 0.413,
+    "csi": 0.432,
+    "ranking": 0.503,
+    "events": 208469,
+    "cases": 9217782
+   },
+   "stormnet": {
+    "caught": 0.708,
+    "false_alarms": 0.439,
+    "csi": 0.455,
+    "ranking": 0.668,
+    "events": 208469,
+    "cases": 9217782
+   }
+  },
+  "airport_thunder": {
+   "distance": {
+    "caught": 0.269,
+    "false_alarms": 0.82,
+    "csi": 0.121,
+    "ranking": 0.126,
+    "events": 264,
+    "cases": 4923
+   },
+   "motion": {
+    "caught": 0.36,
+    "false_alarms": 0.825,
+    "csi": 0.133,
+    "ranking": 0.122,
+    "events": 264,
+    "cases": 4923
+   },
+   "stormnet": {
+    "caught": 0.326,
+    "false_alarms": 0.816,
+    "csi": 0.133,
+    "ranking": 0.167,
+    "events": 264,
+    "cases": 4923
+   }
+  }
+ },
+ "2026": {
+  "cloud": {
+   "distance": {
+    "caught": 0.525,
+    "false_alarms": 0.602,
+    "csi": 0.292,
+    "ranking": 0.377,
+    "events": 190851,
+    "cases": 9290552
+   },
+   "motion": {
+    "caught": 0.639,
+    "false_alarms": 0.434,
+    "csi": 0.429,
+    "ranking": 0.491,
+    "events": 190851,
+    "cases": 9290552
+   },
+   "stormnet": {
+    "caught": 0.685,
+    "false_alarms": 0.395,
+    "csi": 0.473,
+    "ranking": 0.698,
+    "events": 190851,
+    "cases": 9290552
+   }
+  },
+  "airport_thunder": {}
+ },
+ "levels": {
+  "distance": -16.94356918334961,
+  "motion": -0.0,
+  "stormnet": 0.20001868903636932
+ },
+ "ground_levels": {
+  "distance": -31.80000114440918,
+  "motion": -29.68000030517578,
+  "stormnet": 0.0412273146212101
+ }
+}
